@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Personal application data
+tasks.json
+
+# Test artifacts
+.coverage
+.pytest_cache/
+
+# IDE files
+.idea/
